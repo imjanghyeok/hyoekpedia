@@ -1,0 +1,13 @@
+package com.imjanghyeog.knowledgeos.visual.domain;
+
+public enum VisualExplanationErrorCode {
+    UNSUPPORTED_SCHEMA_VERSION,
+    INVALID_STRUCTURE,
+    INVALID_IDENTIFIER,
+    DUPLICATE_IDENTIFIER,
+    INVALID_DIMENSIONS,
+    INVALID_TIMING,
+    DANGLING_REFERENCE,
+    PROJECT_NOT_FOUND,
+    STALE_PROJECT_REVISION
+}

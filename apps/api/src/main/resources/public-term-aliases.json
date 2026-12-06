@@ -1,0 +1,8 @@
+[
+  {"tag":"dns","title":"DNS","aliases":["도메인 네임 시스템","Domain Name System"]},
+  {"tag":"http","title":"HTTP","aliases":["하이퍼텍스트 전송 프로토콜","Hypertext Transfer Protocol"]},
+  {"tag":"gc","title":"GC","aliases":["가비지 컬렉션","Garbage Collection"]},
+  {"tag":"jvm","title":"JVM","aliases":["자바 가상 머신","Java Virtual Machine"]},
+  {"tag":"sql","title":"SQL","aliases":["구조화 질의 언어","Structured Query Language"]},
+  {"tag":"tcp","title":"TCP","aliases":["전송 제어 프로토콜","Transmission Control Protocol"]}
+]

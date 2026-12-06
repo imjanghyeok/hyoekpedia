@@ -1,0 +1,42 @@
+.project {
+  max-width: 56rem;
+  margin: auto;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+.project h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.25;
+}
+.project section {
+  margin: 2rem 0;
+}
+.project p {
+  white-space: pre-line;
+}
+.claim {
+  border-top: 1px solid currentColor;
+  padding-top: 1rem;
+}
+.project a:focus-visible {
+  outline: 3px solid #4477cc;
+  outline-offset: 3px;
+}
+.project ul {
+  padding-left: 1.3rem;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+.list li {
+  padding: 1rem 0;
+  border-top: 1px solid currentColor;
+}
+.pagination {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "languages",
+    "title": "언어·런타임",
+    "tags": [
+      "java",
+      "javascript",
+      "node.js",
+      "jvm",
+      "gc",
+      "dom",
+      "스택",
+      "자원 수명",
+      "데이터 수명"
+    ]
+  },
+  {
+    "slug": "web-network",
+    "title": "웹·네트워크",
+    "tags": [
+      "http",
+      "https",
+      "dns",
+      "websocket",
+      "oauth",
+      "csrf",
+      "xss",
+      "ssh",
+      "네트워크",
+      "웹·보안",
+      "인증·인가",
+      "실시간·메시징"
+    ]
+  },
+  {
+    "slug": "data-storage",
+    "title": "데이터베이스·저장",
+    "tags": [
+      "postgresql",
+      "mysql",
+      "sql",
+      "typeorm",
+      "데이터베이스",
+      "트랜잭션",
+      "마이그레이션",
+      "파일·저장",
+      "해시",
+      "캐시"
+    ]
+  },
+  {
+    "slug": "design-concurrency",
+    "title": "설계·동시성",
+    "tags": [
+      "애플리케이션 설계",
+      "api 계약",
+      "동시성",
+      "비동기",
+      "알고리즘·자료구조",
+      "중복 판정",
+      "시간·날짜",
+      "kafka"
+    ]
+  },
+  {
+    "slug": "infrastructure",
+    "title": "인프라·운영",
+    "tags": [
+      "docker",
+      "홈랩",
+      "배포·운영",
+      "관측",
+      "복구·백업",
+      "성능 측정"
+    ]
+  },
+  {
+    "slug": "testing-collaboration",
+    "title": "테스트·협업",
+    "tags": [
+      "테스트·협업",
+      "실험 설계",
+      "문서 기여",
+      "기술 교육"
+    ]
+  },
+  {
+    "slug": "ai-search",
+    "title": "AI·검색",
+    "tags": [
+      "ai",
+      "llm",
+      "벡터 검색",
+      "대화 상태"
+    ]
+  },
+  {
+    "slug": "writing-visuals",
+    "title": "글쓰기·시각화",
+    "tags": [
+      "글쓰기·편집",
+      "다이어그램"
+    ]
+  }
+]

@@ -1,0 +1,852 @@
+.main {
+  width: min(100% - 3rem, 78rem);
+  margin: auto;
+  padding: 3rem 0 6rem;
+}
+.spike {
+  display: grid;
+  gap: 1.5rem;
+}
+.spike header {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 48rem;
+}
+.eyebrow {
+  color: #9cc7ff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+}
+.spike h1 {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(14rem, 18rem) 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+.controls {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid #3a465a;
+  border-radius: 1rem;
+  background: #121a28;
+}
+.controls label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 700;
+}
+.controls input {
+  min-width: 0;
+  padding: 0.6rem;
+  border: 1px solid #536176;
+  border-radius: 0.4rem;
+  color: #fff;
+  background: #08101d;
+}
+.controls button {
+  padding: 0.7rem;
+  border: 0;
+  border-radius: 0.45rem;
+  color: #07101f;
+  background: #9cc7ff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.canvas {
+  width: 100%;
+  max-height: 68rem;
+  border: 1px solid #3a465a;
+  border-radius: 1rem;
+  background: #08101d;
+}
+.background {
+  fill: #0b1220;
+}
+.caption {
+  fill: #b9cae5;
+  font-size: 40px;
+  font-family: Arial, sans-serif;
+}
+.node,
+.selectedNode {
+  fill: #152944;
+  stroke: #6385b2;
+  stroke-width: 5;
+  cursor: pointer;
+}
+.selectedNode {
+  fill: #174e82;
+  stroke: #b7ddff;
+  stroke-width: 8;
+}
+.nodeLabel {
+  fill: white;
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+.connector {
+  fill: none;
+  stroke: #9cc7ff;
+  stroke-width: 8;
+}
+.arrow {
+  fill: #9cc7ff;
+}
+.note {
+  color: var(--muted);
+}
+@media (max-width: 700px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.editor,
+.projectList {
+  display: grid;
+  gap: 1.5rem;
+}
+.editorHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+}
+.editorHeader h1 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+.editorHeader p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 48rem;
+}
+.backLink {
+  color: #b7ddff;
+  font-weight: 700;
+}
+.primaryAction {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #9cc7ff;
+  color: #07101f;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.primaryAction:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.sceneTabs,
+.elementActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.sceneTabs button,
+.elementActions button {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #536176;
+  border-radius: 0.45rem;
+  background: #121a28;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sceneTabs button[aria-pressed="true"],
+.elementActions button:hover {
+  border-color: #9cc7ff;
+  background: #174e82;
+}
+.sceneTabs button:disabled,
+.elementActions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.editorWorkspace {
+  display: grid;
+  grid-template-columns: minmax(17rem, 21rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.inspector {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #3a465a;
+  border-radius: 1rem;
+  background: #121a28;
+}
+.inspector h2 {
+  margin: 0.6rem 0 0;
+  color: #e8f1ff;
+  font-size: 1rem;
+}
+.inspector label {
+  display: grid;
+  gap: 0.35rem;
+  color: #e8f1ff;
+  font-weight: 700;
+}
+.inspector input,
+.inspector select,
+.inspector textarea {
+  min-width: 0;
+  padding: 0.6rem;
+  border: 1px solid #536176;
+  border-radius: 0.4rem;
+  color: #fff;
+  background: #08101d;
+}
+.checkbox {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+.checkbox input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.numberGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+.helper,
+.canvasHelp {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.canvasFrame {
+  min-width: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.editor .canvas {
+  width: 100%;
+  max-height: min(72rem, 78vh);
+  touch-action: none;
+}
+.element,
+.selectedElement {
+  fill: #152944;
+  stroke: #6385b2;
+  stroke-width: 5;
+  cursor: grab;
+}
+.selectedElement {
+  fill: #174e82;
+  stroke: #b7ddff;
+  stroke-width: 8;
+}
+.lockedElement {
+  opacity: 0.68;
+  cursor: not-allowed;
+}
+.unsaved {
+  margin: 0;
+  color: #f8db89;
+  font-weight: 800;
+}
+.message {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.85rem;
+  border-radius: 0.55rem;
+  border: 1px solid #6385b2;
+  background: #13233a;
+  color: #e8f1ff;
+}
+.message p {
+  margin: 0;
+  flex: 1 1 30rem;
+}
+.message button {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #9cc7ff;
+  border-radius: 0.4rem;
+  color: #07101f;
+  background: #b7ddff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.empty {
+  padding: 2rem;
+  border: 1px dashed #536176;
+  border-radius: 1rem;
+  background: #121a28;
+}
+.empty h2,
+.empty p {
+  margin: 0;
+}
+.empty p {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+.projectItems {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.projectItems a {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid #3a465a;
+  border-radius: 0.75rem;
+  color: #fff;
+  background: #121a28;
+  text-decoration: none;
+}
+.projectItems a:hover {
+  border-color: #9cc7ff;
+}
+.projectItems span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+@media (max-width: 850px) {
+  .editorWorkspace {
+    grid-template-columns: 1fr;
+  }
+  .editorHeader {
+    flex-direction: column;
+  }
+}
+
+.sceneExport {
+  border: 1px solid var(--line);
+  padding: 1rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.sceneExport p {
+  line-height: 1.6;
+  margin: 0.75rem 0;
+}
+.sceneExport label {
+  display: block;
+  margin: 0.75rem 0;
+}
+.sceneExport button,
+.sceneExport select {
+  padding: 0.5rem 0.75rem;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  font: inherit;
+}
+.sceneExport figure {
+  margin: 1rem 0;
+}
+.sceneExport img {
+  display: block;
+  width: min(100%, 22rem);
+  height: auto;
+  border: 1px solid var(--line);
+}
+.sceneExport figcaption {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+/* Match the actual SVG viewport to its scene ratio, so dragging has no letterbox offset. */
+.editor .canvas {
+  width: min(100%, calc(78vh * 0.5625));
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1080 / 1920;
+}
+.inspector ul {
+  padding-left: 1rem;
+  color: #e8f1ff;
+}
+.inspector li {
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+.inspector li button {
+  margin: 0.3rem 0;
+  padding: 0.4rem;
+  color: #e8f1ff;
+  border: 1px solid #6385b2;
+  background: #152944;
+}
+
+/* The base SVG and motion overlay must share the same viewport, including at mobile sizes. */
+.canvasFrame > div {
+  width: min(100%, calc(78vh * 0.5625));
+}
+.editor .canvas {
+  width: 100%;
+}
+.inspector fieldset {
+  min-width: 0;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  border: 1px solid #536176;
+  border-radius: 0.5rem;
+  display: grid;
+  gap: 0.65rem;
+}
+.inspector fieldset button {
+  padding: 0.5rem;
+  border: 1px solid #6385b2;
+  color: #e8f1ff;
+  background: #152944;
+}
+@media (min-width: 851px) {
+  .inspector {
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+  .canvasFrame {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+/* Authoring is a drawing workspace; inspector details are secondary to the canvas. */
+.editorHeader h1 {
+  font-size: 1.8rem;
+}
+.editorWorkspace {
+  grid-template-columns: minmax(0, 1fr) 18rem;
+  align-items: start;
+}
+.canvasFrame {
+  order: 1;
+  position: static;
+}
+.inspector {
+  order: 2;
+  max-height: 78vh;
+  overflow: auto;
+  background: var(--background);
+  border-color: var(--line);
+}
+.inspector h2,
+.inspector label,
+.inspector li {
+  color: var(--foreground);
+}
+.inspector > div {
+  display: grid;
+  gap: 0.8rem;
+}
+.editor [hidden] {
+  display: none !important;
+}
+.inspector details {
+  border-top: 1px solid var(--line);
+  padding-top: 0.8rem;
+}
+.inspector summary {
+  color: var(--muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-bottom: 0.7rem;
+}
+.panelTabs {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem !important;
+}
+.panelTabs button {
+  white-space: nowrap;
+  padding: 0.6rem;
+  border: 0;
+  border-radius: 0.4rem;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+.panelTabs button[aria-selected="true"] {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--foreground);
+}
+.canvasFrame > div {
+  width: 100%;
+}
+.editor .canvas {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1080 / 1920;
+  border: 0;
+  border-radius: 0;
+}
+.canvasToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 0.6rem;
+}
+.drawingTools,
+.historyTools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.drawingTools button,
+.historyTools button {
+  display: grid;
+  gap: 0.25rem;
+  justify-items: center;
+  min-width: 3.2rem;
+  padding: 0.45rem 0.55rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  color: var(--foreground);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+.drawingTools button:hover,
+.drawingTools button[aria-pressed="true"],
+.historyTools button:hover {
+  border-color: var(--line);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.drawingTools button svg {
+  width: 24px;
+  height: 24px;
+}
+.historyTools button {
+  font-size: 1.6rem;
+}
+.historyTools button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.historyTools label {
+  display: flex;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.drawingTools details {
+  position: relative;
+  font-size: 0.8rem;
+  padding: 0.5rem;
+}
+.drawingTools summary {
+  cursor: pointer;
+}
+.drawingTools details > div {
+  position: absolute;
+  z-index: 5;
+  top: 100%;
+  right: 0;
+  min-width: 10rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--background);
+  padding: 0.5rem;
+}
+.inlineText {
+  width: 100%;
+  height: 100%;
+  resize: none;
+  background: #152236;
+  color: #fff;
+  font-family: "Hyeok UI", sans-serif;
+  font-size: 32px;
+  padding: 16px;
+  border: 2px solid #a8ceff;
+}
+.secondaryPanel {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.secondaryPanel > summary {
+  color: var(--muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.secondaryPanel[open] > summary {
+  margin-bottom: 1rem;
+}
+@media (max-width: 850px) {
+  .editorWorkspace {
+    grid-template-columns: 1fr;
+  }
+  .inspector {
+    max-height: none;
+  }
+  .drawingTools button {
+    min-width: 2.7rem;
+  }
+}
+.motionTracks {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+.motionTracks > div {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.motionTracks > div > div {
+  height: 1.4rem;
+  background: color-mix(in srgb, var(--foreground) 6%, transparent);
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+.motionTracks button {
+  height: 100%;
+  min-width: 8px;
+  border: 0;
+  border-radius: 0.25rem;
+  background: var(--accent);
+  color: var(--background);
+  font-size: 0.65rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+fieldset.editor {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.effectGallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+.effectGallery button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 12px;
+  min-width: 0;
+  text-align: left;
+  border: 1px solid var(--border, #d1cbbf);
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+}
+.effectGallery button:not(:disabled):hover {
+  background: rgba(101, 161, 180, 0.12);
+  border-color: #68a5b9;
+}
+.effectGallery button:disabled {
+  opacity: 0.45;
+}
+.effectGallery strong {
+  font-size: 13px;
+}
+.effectGallery small {
+  font-size: 11px;
+  line-height: 1.55;
+  word-break: keep-all;
+  opacity: 0.8;
+}
+.effectSymbol {
+  font-size: 26px;
+  height: 38px;
+  color: #458da7;
+}
+.graphThumbnail {
+  width: 100%;
+  height: 48px;
+  color: #458da7;
+}
+.selectionHint {
+  font-size: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(101, 161, 180, 0.12);
+}
+
+.sequenceTools {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+}
+.sequenceTools button,
+.sequenceTools select {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.7rem;
+}
+.sequenceTools button:disabled {
+  opacity: 0.45;
+}
+.sequenceTools details {
+  max-width: 32rem;
+}
+.sequenceTools summary {
+  cursor: pointer;
+  padding: 0.5rem;
+}
+.sequenceTools label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem;
+}
+.sequenceTools p {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.inspector textarea {
+  min-height: 7rem;
+  width: 100%;
+  resize: vertical;
+  font: inherit;
+  line-height: 1.6;
+}
+/* The chart table shares the drawing inspector's fields and visual rhythm. */
+.chartPanel,
+.chartFields {
+  display: grid;
+  gap: 0.85rem;
+  min-width: 0;
+}
+.chartPanel p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+  font-size: 0.82rem;
+}
+.chartPanel button,
+.chartButton {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--foreground);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.chartPanel button:hover:not(:disabled),
+.chartButton:hover:not(:disabled) {
+  background: rgba(101, 161, 180, 0.12);
+}
+.chartPanel button:disabled,
+.chartButton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.chartPanel button:focus-visible,
+.chartButton:focus-visible {
+  outline: 2px solid #458da7;
+  outline-offset: 3px;
+}
+.chartPanel fieldset {
+  margin-top: 0;
+  border-color: var(--line);
+}
+.chartPanel fieldset label {
+  margin-bottom: 0.75rem;
+}
+.chartPanel fieldset button {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--foreground);
+  border-radius: 0.5rem;
+}
+.chartPanel input[aria-invalid="true"] {
+  border-color: #bd6b64;
+}
+
+.motionExportMedia {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.aiPanel {
+  padding: 1rem;
+  max-width: 850px;
+}
+.aiPanel fieldset {
+  display: grid;
+  gap: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  padding: 1rem;
+  margin-block: 1rem;
+}
+.aiPanel label {
+  display: grid;
+  gap: 0.4rem;
+}
+.aiPanel input:not([type="checkbox"]),
+.aiPanel textarea,
+.aiPanel select {
+  font: inherit;
+  width: 100%;
+  padding: 0.65rem;
+  box-sizing: border-box;
+}
+.aiPanel input[type="checkbox"] {
+  width: auto;
+}
+.aiPanel pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 400px;
+  font-size: 0.8rem;
+}
+.aiExcerpt {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.aiStages,
+.aiActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.7rem;
+}
+.aiStages [aria-current="step"] {
+  font-weight: 700;
+}
+
+.aiPreview {
+  width: 100%;
+  max-width: 420px;
+  max-height: 620px;
+  object-fit: contain;
+}

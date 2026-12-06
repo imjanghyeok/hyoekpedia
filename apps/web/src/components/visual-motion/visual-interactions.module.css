@@ -1,0 +1,59 @@
+.targets {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.targets button {
+  position: absolute;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  background: transparent;
+  cursor: help;
+  pointer-events: auto;
+}
+.targets button:hover {
+  border-color: #9cc7ff88;
+  background: #9cc7ff08;
+}
+.targets button:focus-visible {
+  border-color: #9cc7ff;
+  outline: 2px solid #9cc7ff;
+  outline-offset: 2px;
+}
+.explanations {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.explanations summary {
+  cursor: pointer;
+  padding: 0.4rem 0;
+}
+.explanations dt {
+  font-weight: 600;
+}
+.explanations dd {
+  margin: 0.2rem 0 1rem;
+}
+.active {
+  padding: 0.7rem 0.9rem;
+  margin: 0.35rem 0;
+  border-left: 2px solid var(--accent);
+  background: color-mix(in srgb, currentColor 3%, transparent);
+}
+.active[hidden] {
+  display: none;
+}
+.active p {
+  margin: 0.35rem 0;
+}
+.active button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 0.3rem;
+  padding: 0.3rem 0.6rem;
+}

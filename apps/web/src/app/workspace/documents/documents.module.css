@@ -1,0 +1,375 @@
+.dashboard,
+.editor,
+.revision {
+  display: grid;
+  gap: 2rem;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: start;
+}
+.header h1 {
+  font-size: clamp(2.25rem, 7vw, 4rem);
+  line-height: 1;
+  margin-top: 0.5rem;
+}
+.eyebrow,
+.metadata {
+  color: #666;
+  font-size: 0.875rem;
+  letter-spacing: 0.03em;
+}
+.actions,
+.filters,
+.pagination,
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+.primaryAction,
+.secondaryAction,
+.dangerAction,
+.filters button,
+.pagination button {
+  border: 1px solid #171717;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  cursor: pointer;
+}
+.editor button.primaryAction,
+.primaryAction {
+  color: white;
+  background: #171717;
+  font-weight: 700;
+}
+.secondaryAction,
+.filters button,
+.pagination button {
+  color: inherit;
+  background: transparent;
+}
+.editor button.dangerAction,
+.dangerAction {
+  color: #9f1d1d;
+  border-color: #9f1d1d;
+  background: transparent;
+}
+.dashboard .filters button {
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+}
+.dashboard .filters button[aria-pressed="true"],
+.filters button[aria-pressed="true"] {
+  color: white;
+  background: #171717;
+}
+.documentList {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+}
+.documentList a {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.2rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 0.75rem;
+}
+.documentTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.pagination {
+  justify-content: space-between;
+}
+.pagination button:disabled,
+.actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.form {
+  display: grid;
+  gap: 1.2rem;
+}
+.form label {
+  display: grid;
+  gap: 0.45rem;
+  flex: 1 1 12rem;
+  font-weight: 700;
+}
+.form label span {
+  color: #666;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  border: 1px solid #aaa;
+  border-radius: 0.45rem;
+  padding: 0.75rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+}
+.markdown {
+  resize: vertical;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important;
+  line-height: 1.55;
+}
+.error,
+.message {
+  padding: 0.8rem 1rem;
+  border-radius: 0.45rem;
+  background: #fff0f0;
+  color: #7f1d1d;
+}
+.empty {
+  padding: 2rem;
+  border: 1px dashed #aaa;
+  border-radius: 0.75rem;
+  text-align: center;
+}
+.backLink {
+  text-decoration: underline;
+}
+.publicationField,
+.searchField {
+  display: grid;
+  gap: 0.5rem;
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+.publicationField input,
+.publicationField select,
+.searchField input {
+  padding: 0.75rem;
+  border: 1px solid #aaa;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  width: 100%;
+  min-width: 0;
+}
+.draftBadge {
+  color: #8a4a00;
+  font-size: 0.875rem;
+}
+.revisions {
+  display: grid;
+  gap: 1rem;
+  border-top: 1px solid #d4d4d4;
+  padding-top: 2rem;
+}
+.revisions ol {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.5rem;
+}
+.revisions li span {
+  display: block;
+  color: #666;
+  font-size: 0.875rem;
+  margin-top: 0.2rem;
+}
+.revision pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  padding: 1.25rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.publication {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid #aaa;
+  border-radius: 0.75rem;
+}
+.publication > div:first-child {
+  display: grid;
+  gap: 0.45rem;
+}
+.publication label {
+  display: grid;
+  gap: 0.45rem;
+  flex: 1 1 14rem;
+  font-weight: 700;
+}
+.publication input,
+.publication select {
+  width: 100%;
+  border: 1px solid #aaa;
+  border-radius: 0.45rem;
+  padding: 0.75rem;
+  color: inherit;
+  background: transparent;
+}
+.publication button {
+  border: 1px solid #171717;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  cursor: pointer;
+}
+.publication button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.preview {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-top: 1px solid #aaa;
+  line-height: 1.65;
+}
+.preview > div {
+  display: grid;
+  gap: 0.8rem;
+}
+.preview pre {
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+@media (prefers-color-scheme: dark) {
+  .eyebrow,
+  .metadata,
+  .revisions li span {
+    color: #aaa;
+  }
+  .error,
+  .message {
+    background: #3d1717;
+    color: #ffd7d7;
+  }
+}
+@media (max-width: 42rem) {
+  .header {
+    flex-direction: column;
+  }
+  .pagination {
+    justify-content: center;
+  }
+}
+
+.conflictText {
+  max-height: 20rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.editor {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-inline-size: 0;
+}
+.preview img {
+  max-width: 100%;
+  height: auto;
+}
+
+.revisionCompare {
+  margin-top: 24px;
+  border: 1px solid var(--border, #d4d0c6);
+  padding: 20px;
+  border-radius: 12px;
+}
+.revisionCompare dl {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 10px;
+}
+.revisionCompare dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.revisionDiff {
+  max-height: 480px;
+  overflow: auto;
+  font-family: monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.revisionDiff [data-change="removed"] {
+  background: rgba(217, 92, 92, 0.16);
+}
+.revisionDiff [data-change="added"] {
+  background: rgba(58, 164, 119, 0.16);
+}
+.revisionColumns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.revisionColumns pre {
+  max-height: 480px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .revisionColumns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.revisions li {
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+}
+.revisions li > button {
+  margin: 8px 0 4px;
+}
+.revisions button,
+.revisionCompare button {
+  padding: 8px 12px;
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.revisions button:not(:disabled):hover,
+.revisionCompare button:not(:disabled):hover {
+  background: rgba(105, 163, 183, 0.14);
+}
+.revisions button:disabled,
+.revisionCompare button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.revisions button:focus-visible,
+.revisionCompare button:focus-visible {
+  outline: 2px solid #68a5b9;
+  outline-offset: 3px;
+}
+
+.aiText {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 18rem;
+  overflow: auto;
+}
+.publication textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 0.75rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}

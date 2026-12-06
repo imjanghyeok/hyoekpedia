@@ -1,0 +1,50 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage --coverage.include='src/**/*.{ts,tsx}' --coverage.exclude='src/**/*.{test,spec}.{ts,tsx}' --coverage.reporter=text --coverage.reporter=html --coverage.reporter=json-summary",
+    "test:e2e": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx,mjs}\" \"*.ts\" \"*.mts\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx,mjs}\" \"*.ts\" \"*.mts\"",
+    "licenses:generate": "node scripts/collect-third-party-notices.mjs",
+    "prebuild": "npm run runtime:build && npm run licenses:generate",
+    "predev": "npm run runtime:build && npm run licenses:generate",
+    "test:licenses": "node --test tests/license-notices.test.mjs",
+    "runtime:build": "node scripts/build-playground-runtime.mjs && node scripts/build-media-runtime.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0 <27"
+  },
+  "packageManager": "npm@11.6.0",
+  "dependencies": {
+    "@jitl/quickjs-ffi-types": "0.32.0",
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "gifenc": "1.0.3",
+    "mediabunny": "1.61.3",
+    "next": "16.4.3",
+    "quickjs-emscripten-core": "0.32.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "4.1.11",
+    "esbuild": "0.28.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "prettier": "3.9.9",
+    "typescript": "^5",
+    "vitest": "4.1.11"
+  }
+}

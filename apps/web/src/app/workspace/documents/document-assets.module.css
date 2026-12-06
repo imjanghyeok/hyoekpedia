@@ -1,0 +1,53 @@
+.assets {
+  display: grid;
+  gap: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 0.6rem;
+  padding: 1rem;
+  min-width: 0;
+}
+.assets p {
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+.assets button {
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.assets button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.assets button:focus-visible {
+  outline: 3px solid #6b8fff;
+  outline-offset: 2px;
+}
+.list {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+.list li {
+  display: grid;
+  gap: 0.6rem;
+  border-top: 1px solid #aaa;
+  padding-top: 1rem;
+  min-width: 0;
+}
+.thumbnail {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 12rem;
+  object-fit: contain;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

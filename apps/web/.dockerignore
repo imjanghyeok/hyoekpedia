@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.gitignore
+.next
+node_modules
+**/node_modules
+public/playground/apps
+test-results
+playwright-report
+coverage
+npm-debug.log*
+*.tsbuildinfo
+.cache

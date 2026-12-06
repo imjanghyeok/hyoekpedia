@@ -1,0 +1,83 @@
+.authoring {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.toolbar button,
+.preview button {
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+.toolbar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.toolbar button:focus-visible,
+.preview button:focus-visible {
+  outline: 3px solid #6b8fff;
+  outline-offset: 2px;
+}
+.authoring textarea {
+  resize: vertical;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important;
+  line-height: 1.55;
+}
+.authoring p,
+.policy {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.preview {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 0.6rem;
+  min-width: 0;
+}
+.preview > button {
+  justify-self: start;
+}
+.body {
+  overflow-x: auto;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+.body > * + * {
+  margin-top: 0.8rem;
+}
+.body pre {
+  overflow-x: auto;
+  white-space: pre;
+  padding: 0.8rem;
+  background: #8881;
+}
+.body table {
+  border-collapse: collapse;
+}
+.body th,
+.body td {
+  border: 1px solid #aaa;
+  padding: 0.45rem;
+}
+.body ul,
+.body ol {
+  padding-inline-start: 1.5rem;
+}
+.body a {
+  text-decoration: underline;
+}
+.body img {
+  max-width: 100%;
+  height: auto;
+}

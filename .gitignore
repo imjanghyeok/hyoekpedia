@@ -1,0 +1,53 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+.idea/
+.vscode/
+.codex/
+*.iml
+
+apps/api/.gradle/
+apps/api/build/
+apps/web/.next/
+apps/web/coverage/
+apps/web/node_modules/
+apps/web/out/
+apps/web/*.tsbuildinfo
+apps/web/playwright-report/
+apps/web/test-results/
+
+infra/data/
+
+# Private generated captures, transfer bundles and credentials are never source.
+output/
+*.dump
+*.bundle
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+owner-password.txt
+production.env
+review.env
+__pycache__/
+*.pyc
+
+# Generated from the exact installed frontend dependencies before dev/build.
+apps/web/public/third-party-notices.txt
+
+# Built from pinned reviewed Worker source and WASM at prebuild/predev.
+apps/web/public/visual-runtime/
+
+# Exact upstream preferred source for the MPL media runtime; generated at build.
+apps/web/public/third-party-sources/
+
+# Fixed playground sources build into the existing Web image.
+apps/web/playground/**/node_modules/
+apps/web/playground/**/*.tsbuildinfo
+apps/web/public/playground/apps/
+
+# Reproducible licensed audio preparation, independent of Playwright cleanup.
+apps/web/.cache/rhythm-music/

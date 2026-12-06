@@ -1,0 +1,142 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+.card {
+  min-width: 0;
+}
+.card h2 {
+  font-size: 1.35rem;
+  margin: 0.9rem 0 0.5rem;
+}
+.card p {
+  line-height: 1.7;
+  margin: 0.4rem 0;
+}
+.cover {
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef0f3;
+  border-radius: 12px;
+  color: #243044;
+}
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cover span {
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  padding: 1.5rem;
+}
+.icon img {
+  width: auto;
+  height: auto;
+  max-width: 55%;
+  max-height: 55%;
+  object-fit: contain;
+}
+.meta {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+.detail {
+  max-width: 52rem;
+  margin: auto;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.detail header {
+  margin: 2.5rem 0;
+}
+.detail h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.intro {
+  font-size: 1.2rem;
+}
+.detail figure {
+  margin: 2rem 0;
+}
+.detail figcaption {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+}
+.detail section {
+  margin: 2rem 0;
+}
+.detail h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.65rem;
+}
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  border-block: 1px solid #8883;
+}
+.detail dl > div {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #8883;
+}
+.detail dt {
+  font-weight: 600;
+}
+.detail dd {
+  margin: 0;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.links a {
+  border: 1px solid #8885;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .facts {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .detail dl > div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+  .detail section {
+    margin: 1.5rem 0;
+  }
+}
+
+.cover[data-project="facefriend"] {
+  background: #ffe9e8;
+}
+.cover[data-project="disasterkok"] img {
+  max-width: 108px;
+}
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,209 @@
+.main {
+  width: min(100% - 3rem, 64rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 6vw, 5rem) 0 3rem;
+  line-height: 1.8;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.introduction {
+  max-width: 44rem;
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+}
+.introduction h1 {
+  margin-top: 0.75rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.3;
+}
+.description {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.note {
+  margin-top: 1.75rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  line-height: 1.9;
+}
+.note p + p {
+  margin-top: 0.4rem;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.5rem;
+}
+.links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  text-decoration-color: var(--line);
+}
+.links a:hover {
+  text-decoration-color: currentColor;
+}
+.links span {
+  font-size: 0.7rem;
+}
+.history {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.sectionHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  flex-wrap: wrap;
+}
+.sectionHeading h2 {
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+}
+.sectionHeading p,
+.historyHint {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.historyHint {
+  margin-top: 0.6rem;
+}
+.years {
+  margin-top: 2rem;
+}
+.year {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1.5rem;
+}
+.year h3 {
+  font-family: Georgia, var(--font-korean-reading), serif;
+  color: var(--accent);
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+.timeline {
+  list-style: none;
+  padding: 0 0 0 1.5rem;
+  border-left: 1px solid var(--line);
+}
+.timeline li {
+  position: relative;
+  padding: 0 0 1.75rem;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 3px);
+  top: 0.65rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.activityHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+}
+.activityHeading h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.period {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+.role {
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.detail {
+  margin-top: 0.25rem;
+}
+.detail summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 0.5rem 0;
+  width: fit-content;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.detail p {
+  max-width: 36rem;
+  margin: 0.25rem 0 0.5rem;
+  font-size: 0.85rem;
+}
+.main a:focus-visible,
+.detail summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.main footer {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+@media (max-width: 48rem) {
+  .main {
+    width: min(100% - 2rem, 64rem);
+  }
+  .year {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+  .year h3 {
+    font-size: 1rem;
+  }
+  .timeline {
+    padding-left: 1rem;
+  }
+  .timeline li::before {
+    left: calc(-1rem - 3px);
+  }
+  .activityHeading {
+    display: block;
+  }
+  .period {
+    margin-top: 0.2rem;
+  }
+}
+
+.periodBlock {
+  text-align: right;
+}
+.periodNote {
+  max-width: 24rem;
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+.detail p + p {
+  margin-top: 0.9rem;
+}
+@media (max-width: 48rem) {
+  .periodBlock {
+    text-align: left;
+  }
+}

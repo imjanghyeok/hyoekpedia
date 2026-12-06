@@ -1,0 +1,44 @@
+.main {
+  width: min(100% - 2rem, 52rem);
+  margin: 0 auto;
+  padding: 3rem 0 5rem;
+  overflow-wrap: anywhere;
+}
+.main h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  margin: 1rem 0;
+}
+.main p {
+  line-height: 1.8;
+  margin: 0.8rem 0;
+  color: var(--muted);
+}
+.main ul,
+.main ol {
+  padding-left: 1.5rem;
+}
+.main li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.main a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+.main button {
+  margin: 0.5rem 1rem 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+  color: var(--foreground);
+  background: var(--background);
+  font: inherit;
+  cursor: pointer;
+}

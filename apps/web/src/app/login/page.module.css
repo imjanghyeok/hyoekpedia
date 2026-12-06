@@ -1,0 +1,56 @@
+.main {
+  width: min(100% - 3rem, 36rem);
+  margin: auto;
+  padding: 6rem 0;
+}
+
+.main section {
+  display: grid;
+  gap: 1.25rem;
+  padding: 2rem;
+  border: 1px solid #d8d8d8;
+  border-radius: 1rem;
+}
+
+.main h1 {
+  font-size: 2rem;
+}
+
+.main button {
+  width: fit-content;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  color: #fff;
+  background: #171717;
+  font-weight: 700;
+}
+
+.main form,
+.main label {
+  display: grid;
+  gap: 0.5rem;
+}
+.main form {
+  gap: 1.25rem;
+}
+.main input {
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid #777;
+  border-radius: 0.35rem;
+  font: inherit;
+}
+.main button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+.main button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.main input:focus-visible,
+.main button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}

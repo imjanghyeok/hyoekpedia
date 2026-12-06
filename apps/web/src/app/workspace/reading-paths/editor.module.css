@@ -1,0 +1,45 @@
+.editor {
+  overflow-wrap: anywhere;
+}
+.editor fieldset {
+  min-width: 0;
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+.editor label {
+  display: grid;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+.editor input,
+.editor textarea {
+  width: 100%;
+  box-sizing: border-box;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 0.3rem;
+  padding: 0.6rem;
+  font: inherit;
+}
+.editor textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+.editor li {
+  margin: 0.7rem 0;
+}
+.editor button {
+  max-width: 100%;
+  white-space: normal;
+  margin: 0.25rem;
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+}
+.editor button:focus-visible,
+.editor a:focus-visible {
+  outline: 3px solid #4477cc;
+  outline-offset: 3px;
+}

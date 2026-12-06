@@ -1,0 +1,9 @@
+.dockerignore
+.env
+.env.*
+.git
+.gradle
+.idea
+.vscode
+build
+*.iml

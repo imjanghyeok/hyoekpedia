@@ -1,0 +1,157 @@
+.main {
+  width: 100%;
+  padding-bottom: 7rem;
+}
+.reading {
+  width: min(100% - 3rem, 76rem);
+  margin: 0 auto;
+}
+.recent {
+  padding: 2.5rem 0;
+}
+.sectionHead > p {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+}
+.sectionHead h2 {
+  margin-top: 0.5rem;
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+.noteList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+.noteList li {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--line);
+}
+.noteList time,
+.noteList div > p {
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+.noteList h3 {
+  margin-top: 0.7rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.noteList h3 a:hover {
+  color: var(--accent);
+}
+.noteList span {
+  display: block;
+  margin-top: 0.8rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+.empty {
+  margin-top: 2rem;
+  color: var(--muted);
+}
+@media (max-width: 48rem) {
+  .reading {
+    width: min(100% - 2rem, 76rem);
+  }
+  .noteList {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dailyWord {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 2rem;
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.wordLabel {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+.wordTitle {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  line-height: 1.25;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.wordTitle:hover {
+  color: var(--accent);
+}
+.wordSummary {
+  max-width: 42rem;
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 2;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.wordMeta {
+  align-self: start;
+  display: grid;
+  gap: 1rem;
+  text-align: right;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.wordMeta a {
+  color: var(--accent);
+  padding: 0.5rem 0;
+}
+@media (max-width: 48rem) {
+  .dailyWord {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 2rem 0;
+  }
+  .wordMeta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* Home owns the spacing before the unchanged playground banner. */
+.reading + section {
+  margin-top: 2rem;
+}
+@media (max-width: 48rem) {
+  .recent {
+    padding: 1.5rem 0 1rem;
+  }
+  .noteList {
+    gap: 0;
+    margin-top: 1rem;
+  }
+  .noteList li {
+    padding: 1rem 0;
+  }
+  .noteList li:nth-child(n + 5) {
+    display: none;
+  }
+  .noteList h3 {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .reading + section {
+    margin-top: 1rem;
+  }
+}

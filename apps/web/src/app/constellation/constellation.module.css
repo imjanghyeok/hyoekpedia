@@ -1,0 +1,294 @@
+.sky {
+  position: relative;
+  isolation: isolate;
+  color: #e7e9df;
+  background:
+    radial-gradient(ellipse at 75% 28%, #304d6938, transparent 52%),
+    radial-gradient(ellipse at 42% 52%, #403b6728, transparent 56%), #121f30;
+}
+.sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.4;
+  background: url("/sky-dust.svg") center / cover no-repeat;
+}
+.composition {
+  width: min(100% - 3rem, 76rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem 0;
+}
+.heading {
+  align-self: start;
+  padding: 1rem 0;
+}
+.eyebrow {
+  color: #adc5c1;
+  font-size: 0.65rem;
+  line-height: 1.8;
+  letter-spacing: 0.14em;
+}
+.heading h1 {
+  margin-top: 1rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+.description {
+  margin-top: 1.5rem;
+  color: #bfcbc8;
+  font-size: 0.85rem;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+.count {
+  margin-top: 1.5rem;
+  color: #b9c9c7;
+  font-size: 0.75rem;
+}
+.browse {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.5rem 0;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+.observation {
+  min-width: 0;
+}
+.space {
+  position: relative;
+  height: clamp(18rem, 30vw, 24rem);
+  cursor: grab;
+  touch-action: pan-y;
+}
+.space:active {
+  cursor: grabbing;
+}
+.canvas,
+.static {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.static {
+  pointer-events: none;
+}
+.canvas {
+  opacity: 0;
+}
+.canvas[data-ready="true"] {
+  opacity: 1;
+}
+.hint {
+  color: #b5c7c5;
+  font-size: 0.7rem;
+  line-height: 1.8;
+}
+.selected {
+  margin-top: 0.7rem;
+  font-family: Georgia, var(--font-korean-reading), serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.selected a {
+  display: inline-block;
+  padding: 0.35rem 0;
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-color: #a4b4aa70;
+}
+.selected a:hover {
+  color: #e9dfb8;
+}
+.articleList {
+  margin-top: 0.7rem;
+  color: #b5c9c5;
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+.articleList summary {
+  width: fit-content;
+  min-height: 2.75rem;
+  padding: 0.65rem 0;
+  cursor: pointer;
+}
+.articleList ul {
+  list-style: none;
+  margin: 0.5rem 0;
+}
+.articleList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #b8c6bd25;
+}
+.articleList li a {
+  padding: 0.5rem 0;
+  color: #e0e3da;
+}
+.articleList button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: #e9dfb8;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.articleList button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.fallback {
+  color: #b9c6cb;
+  line-height: 1.9;
+  padding: 2rem 0;
+}
+.selected a,
+.articleList a {
+  overflow-wrap: anywhere;
+}
+.sky :focus-visible {
+  outline: 3px solid #e8d7b1;
+  outline-offset: 3px;
+}
+.canvas:focus-visible {
+  outline-offset: -4px;
+}
+@media (max-width: 48rem) {
+  .composition {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+    width: min(100% - 2rem, 76rem);
+    padding-top: 1rem;
+  }
+  .heading {
+    align-self: start;
+    padding: 0.5rem 0;
+    max-width: 29rem;
+  }
+  .heading h1 {
+    max-width: 18rem;
+  }
+  .description {
+    margin-top: 0.75rem;
+  }
+  .count {
+    margin-top: 0.75rem;
+  }
+  .browse {
+    margin-top: 0.75rem;
+  }
+  .space {
+    height: 21rem;
+  }
+}
+
+.related {
+  margin-top: 0.5rem;
+  color: #b5c9c5;
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+.related ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+.related li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.related a {
+  padding: 0.35rem 0;
+  color: #d8e5dd;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.related button {
+  border: 0;
+  background: transparent;
+  color: #e9dfb8;
+  cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.galaxySpace {
+  width: 100%;
+  min-width: 0;
+}
+.galaxySpace svg {
+  width: 100%;
+  height: clamp(18rem, 30vw, 24rem);
+  overflow: visible;
+}
+.galaxySpace a {
+  fill: #dce9e4;
+  cursor: pointer;
+}
+.galaxySpace a:hover,
+.galaxySpace a:focus-visible {
+  fill: #ffebba;
+}
+.galaxySpace a:hover .galaxyHalo,
+.galaxySpace a:focus-visible .galaxyHalo {
+  opacity: 0.7;
+}
+.galaxyLabel {
+  font-size: 12px;
+}
+.galaxyCount {
+  font-size: 11px;
+  fill: #aabfc5;
+}
+.browse + .browse {
+  margin-left: 1.3rem;
+}
+.crossings {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  font-size: 0.75rem;
+}
+.crossings a {
+  padding: 0.5rem;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.relatedMore summary {
+  width: fit-content;
+  min-height: 44px;
+  padding: 0.6rem 0.35rem;
+  color: #e9dfb8;
+  cursor: pointer;
+}
+.relatedMore summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.relatedMore[open] ul {
+  max-height: 15rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}

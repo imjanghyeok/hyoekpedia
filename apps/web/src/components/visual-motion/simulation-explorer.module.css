@@ -1,0 +1,101 @@
+.experiments {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.experiment {
+  border: 1px solid #324458;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  min-width: 0;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.controls strong {
+  margin-right: auto;
+}
+.controls button {
+  background: #142234;
+  color: #dbe8f7;
+  border: 1px solid #486279;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+.controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.controls label {
+  flex: 1;
+  min-width: 80px;
+}
+.controls input {
+  width: 100%;
+}
+.experiment details {
+  margin-top: 10px;
+}
+.experiment summary {
+  cursor: pointer;
+}
+.experiment fieldset {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0;
+  border: 1px solid #324458;
+  padding: 12px;
+}
+.experiment label {
+  display: grid;
+  gap: 5px;
+}
+.experiment input,
+.experiment select,
+.experiment textarea {
+  max-width: 100%;
+  min-width: 0;
+  color: inherit;
+  background: #0b1220;
+  border: 1px solid #486279;
+  border-radius: 5px;
+  padding: 7px;
+}
+.experiment pre {
+  overflow: auto;
+  max-height: 260px;
+  font-size: 12px;
+}
+.experiment ol {
+  max-height: 280px;
+  overflow: auto;
+  line-height: 1.7;
+}
+.active {
+  color: #f1c875;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+.experiment button:focus-visible,
+.experiment input:focus-visible,
+.experiment summary:focus-visible {
+  outline: 2px solid #8bd3ff;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .experiment * {
+    transition: none !important;
+  }
+}

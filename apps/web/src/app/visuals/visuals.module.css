@@ -1,0 +1,151 @@
+.main {
+  width: min(100% - 2rem, 58rem);
+  margin: 0 auto;
+  padding: 3rem 0 5rem;
+  overflow-wrap: anywhere;
+}
+.main h1 {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  line-height: 1.5;
+  word-break: keep-all;
+  margin: 1rem 0;
+}
+.main p {
+  line-height: 1.7;
+  margin: 0.8rem 0;
+}
+.main a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.scenes {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+  max-width: 46rem;
+  margin: 1.25rem auto;
+}
+.scenes li {
+  min-width: 0;
+  padding: 0;
+}
+.scenes figure {
+  margin: 0;
+}
+.scenes img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: auto;
+}
+.scenes figcaption {
+  margin: 1rem 0;
+  font-weight: 700;
+}
+
+.transcript {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.pages {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+.cards {
+  padding-left: 1.5rem;
+}
+.cards li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.scenes.inline {
+  max-width: 32rem;
+  margin: 1.25rem auto;
+  padding: 0;
+}
+.inline li {
+  padding: 0;
+}
+.inline img {
+  width: 100%;
+  max-width: none;
+}
+.inline summary {
+  cursor: pointer;
+  margin: 0.75rem 0;
+}
+
+.scenePlayer {
+  width: 100%;
+  margin: auto;
+}
+.inline .scenePlayer {
+  width: 100%;
+}
+
+.sceneTools {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: var(--muted, #59686b);
+}
+.sceneTools details {
+  min-width: 0;
+}
+.sceneTools summary {
+  padding: 0.65rem 0;
+  margin: 0;
+  cursor: pointer;
+}
+.detailLink {
+  flex-shrink: 0;
+  padding: 0.65rem 0;
+}
+.downloadMenu {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+}
+.downloadMenu summary {
+  list-style: none;
+  padding: 0.65rem 0;
+  cursor: pointer;
+}
+.downloadMenu summary::-webkit-details-marker {
+  display: none;
+}
+.downloadMenu button {
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.downloadMenu button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.downloadMenu [role="status"]:empty {
+  display: none;
+}
+.downloadMenu [role="status"] {
+  max-width: 18rem;
+}
+
+.figure {
+  margin: 0;
+}
+.scenePlayer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: auto;
+}

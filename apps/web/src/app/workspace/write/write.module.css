@@ -1,0 +1,63 @@
+.main {
+  width: min(100% - 2rem, 52rem);
+  margin: 2.5rem auto 5rem;
+}
+.main h1[id="document-heading"] {
+  font-size: 2rem;
+}
+.main details {
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 0.8rem 1rem;
+}
+.main summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.main details[open] > summary {
+  margin-bottom: 1rem;
+}
+
+.main fieldset {
+  gap: 1rem;
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.main form {
+  gap: 1rem;
+}
+.main form textarea {
+  font-family: "Hyeok UI", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif !important;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.main input,
+.main textarea,
+.main select {
+  border: 1px solid var(--line);
+  background: var(--background);
+  color: var(--foreground);
+  border-radius: 0.5rem;
+  padding: 0.8rem;
+}
+.main form > label:first-child input {
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+.main details {
+  background: transparent;
+}
+.main details[open] {
+  display: grid;
+  gap: 1rem;
+}
+.main button {
+  color: var(--foreground);
+  border-color: var(--line);
+}
+.main button[type="submit"] {
+  background: var(--foreground);
+  color: var(--background);
+}

@@ -1,0 +1,48 @@
+.runner {
+  max-width: 100%;
+  margin: 0.75rem 0;
+  padding: 0.8rem;
+  border: 1px solid var(--border, #555);
+  border-radius: 0.65rem;
+}
+.runner label {
+  display: grid;
+  gap: 0.5rem;
+}
+.runner textarea,
+.source,
+.output {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.runner textarea {
+  width: 100%;
+  min-height: 10rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+.source,
+.output {
+  overflow: auto;
+  max-height: 24rem;
+  padding: 0.6rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.6rem 0;
+}
+.actions button {
+  padding: 0.35rem 0.65rem;
+}
+.limits,
+.actions small {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}

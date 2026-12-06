@@ -1,0 +1,23 @@
+.results {
+  padding-left: 1.5rem;
+}
+.results li {
+  padding: 1rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.results h3 {
+  margin: 0 0 0.5rem;
+}
+.results p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.results h3 {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+.results p {
+  line-height: 1.85;
+}

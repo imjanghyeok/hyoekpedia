@@ -1,0 +1,534 @@
+@font-face {
+  font-family: "Pretendard Reading";
+  src: url("/fonts/PretendardReadingVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.main {
+  width: min(100% - 2rem, 74rem);
+  margin: auto;
+  padding: 1.5rem 0 4rem;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.article {
+  width: min(100%, 50rem);
+  margin: 0 auto;
+}
+.header {
+  padding: clamp(1.5rem, 4vw, 3rem) 0 2rem;
+}
+.maturity {
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.header h1,
+.notFound h1 {
+  margin-top: 0.7rem;
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin-top: 2rem;
+}
+.dates div {
+  display: grid;
+  gap: 0.25rem;
+}
+.dates dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.dates dd {
+  font-size: 0.92rem;
+}
+.content {
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 1.06rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.content > :first-child {
+  margin-top: 0;
+}
+.content > :last-child {
+  margin-bottom: 0;
+}
+.content h2 {
+  margin: 2.6rem 0 0.8rem;
+  font-size: clamp(1.525rem, calc(4vw - 2px), 2.125rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.content h3 {
+  margin: 2rem 0 0.65rem;
+  font-size: 1.275rem;
+  line-height: 1.3;
+}
+.content p,
+.content ul,
+.content ol,
+.content pre,
+.content blockquote {
+  margin: 1rem 0;
+}
+.content ul,
+.content ol {
+  padding-left: 1.5rem;
+}
+.content code {
+  padding: 0.12em 0.35em;
+  border-radius: 0.25rem;
+  background: var(--code-background);
+  font:
+    0.9em ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    monospace;
+}
+.content pre {
+  overflow-x: auto;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--code-background);
+}
+.content pre code {
+  padding: 0;
+  background: transparent;
+}
+.content blockquote {
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+.content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+.footer {
+  width: min(100%, 50rem);
+  margin: 0 auto;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.footer a,
+.notFound a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.notFound {
+  width: min(100% - 2rem, 44rem);
+  margin: auto;
+  padding: clamp(5rem, 16vw, 10rem) 0;
+}
+.notFound > p:not(.maturity) {
+  margin: 1.5rem 0 2rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 36rem) {
+  .navigation {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+}
+
+/* Keep wide technical content inside the article even before hydration. */
+.content {
+  min-width: 0;
+}
+.content pre {
+  max-width: 100%;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+.content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+.content th,
+.content td {
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--line);
+  min-width: 12rem;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.content :is(h1, h2, h3, h4, h5, h6) {
+  scroll-margin-top: 2rem;
+}
+.content :is(h1, h2, h3, h4, h5, h6):focus,
+.content pre:focus,
+.content table:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.25rem;
+}
+.toc {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+.toc h2 {
+  font-size: 1rem;
+}
+.toc ol {
+  list-style: none;
+  margin-top: 0.75rem;
+}
+.toc a {
+  display: inline-block;
+  padding: 0.3rem 0;
+  color: var(--accent);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+.copyButton {
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  background: var(--background);
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+}
+.copyButton:disabled {
+  cursor: wait;
+}
+.copyButton:focus-visible,
+.toc a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.2rem;
+}
+.copyStatus {
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tags a {
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  padding: 0.25rem 0.7rem;
+  color: var(--accent);
+}
+
+.comments {
+  margin: 2rem 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+.comments h2 {
+  margin-bottom: 1rem;
+}
+.comments p {
+  margin: 1rem 0;
+}
+.comments :global(.giscus-frame) {
+  width: 100%;
+  border: 0;
+}
+
+/* In-flow controls never cover the text, including narrow or zoomed viewports. */
+.toc summary {
+  cursor: pointer;
+  font-weight: 700;
+  scroll-margin-top: 1rem;
+}
+.readingLocation {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.toc a[aria-current="location"] {
+  font-weight: 800;
+  text-decoration-thickness: 0.18em;
+}
+.toc summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.2em;
+}
+
+/* Discovery links are reading choices, with their own rhythm outside the prose. */
+.connections {
+  width: min(100%, 50rem);
+  margin: 2.5rem auto;
+  min-width: 0;
+}
+.connections h2 {
+  margin-bottom: 1rem;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+.connectionList {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+}
+.connectionList li {
+  min-width: 0;
+}
+.connectionLink {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) 1rem;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  align-items: start;
+}
+.connectionLink:hover {
+  background: var(--code-background);
+  border-color: var(--accent);
+}
+.connectionLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.25rem;
+}
+.connectionNumber {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  font-variant-numeric: tabular-nums;
+}
+.connectionText {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.connectionTitle {
+  color: var(--accent);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.55;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.connectionSummary {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+.connectionArrow {
+  color: var(--accent);
+  line-height: 1.8;
+}
+@media (max-width: 36rem) {
+  .connectionLink {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    gap: 0.65rem;
+    padding: 1rem;
+  }
+  .connectionArrow {
+    display: none;
+  }
+}
+
+/* The article uses one full Korean/Latin font; site chrome keeps its UI font. */
+.reading {
+  font-family: "Pretendard Reading", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+.reading .header h1 {
+  font-size: clamp(1.875rem, calc(4.5vw - 2px), 2.625rem);
+  font-weight: 700;
+  line-height: 1.38;
+  letter-spacing: -0.035em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.reading .content {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: -0.012em;
+}
+.reading .content :is(h1, h2, h3, h4) {
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.025em;
+}
+.reading .content strong {
+  font-weight: 600;
+}
+.content p,
+.content li {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* Reading paths share the article's aligned discovery cards. */
+.pathSummary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.pathSummary a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.pathSummary a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.25rem;
+}
+.pathProgress {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.seriesOverview {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+.seriesOverview p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  line-height: 1.6;
+}
+.seriesOverview a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+.seriesOverview span {
+  color: var(--muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* A readable cell width is preferable to squeezing technical terms into tiny columns. */
+.content .tableHint {
+  margin: 1rem 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+.content .tableHint:not([hidden]) + table {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 36rem) {
+  .reading .header {
+    padding: 1.5rem 0;
+  }
+  .reading .dates {
+    margin-top: 1.25rem;
+  }
+  .reading .toc {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  .reading .content {
+    padding: 1.5rem 0 2.5rem;
+  }
+  .reading .content > div:first-child > :first-child {
+    margin-top: 0;
+  }
+}
+
+/* On desktop, compare concepts and stories without repeating the same recommendation. */
+.nextReading {
+  width: min(100%, 50rem);
+  margin: 2.5rem auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 2rem;
+}
+.nextReading .connections {
+  width: 100%;
+  margin: 0;
+}
+.nextReading .connectionLink {
+  grid-template-columns: minmax(0, 1fr) 1rem;
+}
+.nextReading .connectionNumber {
+  display: none;
+}
+.references {
+  width: min(100%, 50rem);
+  margin: 2rem auto;
+  border-block: 1px solid var(--line);
+  padding: 1.25rem 0;
+}
+.references > summary {
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.references > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.25rem;
+}
+.references > p {
+  margin-top: 1rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+@media (max-width: 36rem) {
+  .nextReading .connectionLink {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

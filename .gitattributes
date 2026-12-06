@@ -1,0 +1,2 @@
+# Preserve upstream license bytes, including their intentional trailing spaces.
+apps/web/playground/THIRD-PARTY-NOTICES.txt -whitespace
