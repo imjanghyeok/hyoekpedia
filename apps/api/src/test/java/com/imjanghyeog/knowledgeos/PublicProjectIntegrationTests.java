@@ -80,7 +80,7 @@ class PublicProjectIntegrationTests {
                                 "https://github.com/example/project")));
         content.put("startedYear", 2026);
         content.put("sortOrder", 0);
-        content.put("image", "moyeo-logo.png");
+        content.put("image", "example-cover.png");
         content.put("caption", "Project logo");
         content.put("imageSource", "https://github.com/example/project");
         content.put("icon", true);
