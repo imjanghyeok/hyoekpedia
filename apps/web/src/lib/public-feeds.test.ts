@@ -62,18 +62,18 @@ it("reserves static URLs within the 50,000 sitemap limit while RSS stays bounded
   const load = vi.fn(async (number: number) => ({
     kind: "ok" as const,
     data: {
-      items: Array.from({ length: number === 499 ? 89 : 100 }, (_, index) => ({
+      items: Array.from({ length: number === 499 ? 90 : 100 }, (_, index) => ({
         ...article,
         slug: `note-${number * 100 + index}`,
       })),
       page: number,
       size: 100,
-      totalElements: 49989,
+      totalElements: 49990,
       totalPages: 500,
     },
   }));
   const documents = await discoveryDocuments(load);
-  expect(documents).toHaveLength(49989);
+  expect(documents).toHaveLength(49990);
   expect(sitemapXml("https://blog.owner.dev", documents).match(/<url>/g)).toHaveLength(50000);
   const tooLarge = vi.fn(async () => ({
     kind: "ok" as const,
@@ -98,7 +98,7 @@ it("rejects an oversized union when publication changes between pages", async ()
       })),
       page: number,
       size: 100,
-      totalElements: 49989,
+      totalElements: 49990,
       totalPages: 500,
     },
   });
